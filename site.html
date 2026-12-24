@@ -3,4 +3,4 @@
 .b{display:block;width:100%;min-height:52px;margin-top:14px;padding:12px;border:2px solid #33302E;border-radius:10px;background:#E87A30;color:#33302E;font-family:inherit;font-size:22px;font-weight:700;line-height:1.5;text-decoration:none;cursor:pointer;overflow-wrap:anywhere}.s{background:#F4EFE6}[hidden]{display:none}</style></head><body><main><h1>前往大和圖書官網</h1><a class="b" id="a" href="#">打開官網</a></main><script>
 // 官網換網址時，只要改下面這一行
 const SITE='https://daiho-books.angie-chen-ruru.chatgpt.site/';
-const u=SITE+(location.hash==='#contact'?'#contact':'');document.getElementById('a').href=u;location.replace(u)</script></body></html>
+const u=SITE+(['#contact','#publishers'].includes(location.hash)?location.hash:'');document.getElementById('a').href=u;location.replace(u)</script></body></html>
